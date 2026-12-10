@@ -72,7 +72,7 @@
   <g>
     <text x="558" y="106" text-anchor="start" class="title-stroke">RAGAB</text>
     <text x="608" y="152" text-anchor="start" class="meta">FULL-STACK DEVELOPER<tspan class="meta-prefix"> —</tspan></text>
-    <text x="608" y="172" text-anchor="start" class="meta">ASPIRING AI ENGINEER<tspan class="meta-prefix"> —</tspan></text>
+    <text x="608" y="172" text-anchor="start" class="meta">AI ENGINEER<tspan class="meta-prefix"> —</tspan></text>
   </g>
 
   <!-- Minimal Corner Editorial Anchors -->
@@ -80,7 +80,7 @@
   <text x="872" y="34" text-anchor="end" class="corner-meta">YASSINR.ME</text>
 
   <!-- Subtle Accent Dot + Footer Coordinates -->
-  <circle cx="31" cy="291" r="2.5" fill="#ff4500" />
+  <circle cx="31" cy="291" r="2.5" fill="#5ea2ff" />
   <text x="42" y="295" class="corner-meta">NAVICAMPUS · BLACKBOARDER</text>
   <text x="872" y="295" text-anchor="end" class="corner-meta">SHARJAH, UAE</text>
 </svg>
