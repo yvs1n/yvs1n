@@ -66,7 +66,7 @@ Bilingual academic companion for Blackboard Learn & Ultra across 7 UAE universit
 
 | Year | Project | Description | Links |
 | :--- | :--- | :--- | :--- |
-| `2026` | **AgyDock** | Windows Copilot-key edge notch & offline voice bridge (`Win32` · `whisper.cpp` · `KittenTTS` · 11 ★) | [Release](https://github.com/yvs1n/agydock/releases/latest) · [GitHub](https://github.com/yvs1n/agydock) |
+| `2026` | **AgyDock** | Windows Copilot-key edge notch & offline voice bridge (`Win32` · `whisper.cpp` · `KittenTTS`) | [Release](https://github.com/yvs1n/agydock/releases/latest) · [GitHub](https://github.com/yvs1n/agydock) |
 | `2026` | **RustMySpotify** | Native Rust 2024 desktop Spotify client with 12-col Fusion UI, WASAPI mixer & ad shielding | [Live](https://rustmyspotify.yassinr.me/) · [GitHub](https://github.com/yvs1n/rustmyspotify) |
 | `2026` | **Antigravity Wrapped** | Zero-telemetry CLI & Electron recap rendering WebGL2 cards with 1-read AES-256-GCM QR drops | [Live](https://agywrapped.yassinr.me/) · [GitHub](https://github.com/yvs1n/antigravitywrapped) |
 | `2026` | **Masrufi** | AED salary waterfall, tuition runway simulator & iPhone Action Button quick-logger (`React 19`) | [Live](https://masrufi.pages.dev/) |
